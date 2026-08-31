@@ -1,0 +1,277 @@
+/* Remove default spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: rgba(205, 202, 202, 0.921);
+    padding: 40px 20px;
+    min-height: 100vh;
+}
+
+/* Main container */
+.container {
+    max-width: 800px;
+    margin: auto;
+    background-color: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    color: plum;
+    margin-bottom: 8px;
+    font-size: 32px;
+}
+
+.subtitle {
+    text-align: center;
+    color: plum;
+    margin-bottom: 35px;
+    font-weight: 500;
+    font-size: 16px;
+}
+
+/* Fieldset */
+fieldset {
+    border: 2px solid thistle;
+    border-radius: 8px;
+    padding: 22px;
+    margin-bottom: 28px;
+    background-color: lavender;
+}
+
+fieldset:nth-of-type(1) {
+    background-color: lavender;
+    border-color: thistle;
+}
+
+fieldset:nth-of-type(2) {
+    background-color: mistyrose;
+    border-color: peachpuff;
+}
+
+fieldset:nth-of-type(3) {
+    background-color: honeydew;
+    border-color: palegreen;
+}
+
+fieldset:nth-of-type(4) {
+    background-color: aliceblue;
+    border-color: powderblue;
+}
+
+fieldset:nth-of-type(5) {
+    background-color: lightyellow;
+    border-color: khaki;
+}
+
+/* Legend */
+legend {
+    font-size: 17px;
+    font-weight: 600;
+    color: mediumpurple;
+    padding: 0 10px;
+}
+
+fieldset:nth-of-type(2) legend {
+    color: salmon;
+}
+
+fieldset:nth-of-type(3) legend {
+    color: limegreen;
+}
+
+fieldset:nth-of-type(4) legend {
+    color: deepskyblue;
+}
+
+fieldset:nth-of-type(5) legend {
+    color: goldenrod;
+}
+
+/* Labels */
+label {
+    display: block;
+    margin-top: 16px;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: purple;
+    font-size: 14px;
+}
+
+/* Text inputs, select and textarea */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="time"],
+input[type="url"],
+input[type="file"],
+select,
+textarea {
+    width: 100%;
+    padding: 11px 13px;
+    border: 1.5px solid thistle;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    font-family: inherit;
+}
+
+/* Input focus */
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus,
+input[type="date"]:focus,
+input[type="time"]:focus,
+input[type="url"]:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: plum;
+    box-shadow: 0 0 10px rgba(221, 160, 221, 0.4);
+    background-color: lavender;
+}
+
+/* Textarea */
+textarea {
+    resize: vertical;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Radio and checkbox groups */
+.radio-group,
+.checkbox-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+    margin-top: 10px;
+}
+
+/* Labels inside radio/checkbox groups */
+.radio-group label,
+.checkbox-group label {
+    font-weight: 500;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    cursor: pointer;
+}
+
+/* Radio buttons and checkboxes */
+.radio-group input,
+.checkbox-group input {
+    margin: 0;
+    cursor: pointer;
+    width: 18px;
+    height: 18px;
+    accent-color: plum;
+}
+
+/* Terms */
+.terms {
+    margin: 18px 0;
+}
+
+.terms label {
+    font-weight: 500;
+    display: flex;
+    align-items: flex-start;
+    gap: 7px;
+}
+
+.terms input {
+    margin-top: 2px;
+}
+
+/* Buttons */
+.buttons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 35px;
+}
+
+input[type="submit"],
+input[type="reset"] {
+    padding: 12px 32px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    min-width: 150px;
+}
+
+/* Submit button */
+input[type="submit"] {
+    background-color: plum;
+    color: white;
+}
+
+input[type="submit"]:hover {
+    background-color: orchid;
+    box-shadow: 0 4px 15px rgba(221, 160, 221, 0.4);
+    transform: translateY(-2px);
+}
+
+input[type="submit"]:active {
+    transform: translateY(0);
+}
+
+/* Reset button */
+input[type="reset"] {
+    background-color: thistle;
+    color: purple;
+}
+
+input[type="reset"]:hover {
+    background-color: plum;
+    transform: translateY(-2px);
+}
+
+input[type="reset"]:active {
+    transform: translateY(0);
+}
+
+/* Mobile screen */
+@media (max-width: 600px) {
+    .container {
+        padding: 25px;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+
+    input[type="submit"],
+    input[type="reset"] {
+        width: 100%;
+        min-width: auto;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    fieldset {
+        padding: 18px;
+        margin-bottom: 22px;
+    }
+
+    .radio-group,
+    .checkbox-group {
+        gap: 15px;
+        flex-direction: column;
+    }
+}
