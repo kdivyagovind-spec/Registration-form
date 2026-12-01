@@ -23,6 +23,7 @@ This is a simple and interactive Online Course Registration Form created using *
 Online-Course-Registration/
 │── index.html
 │── style.css
+│── script.js
 └── README.md
 ```
 
